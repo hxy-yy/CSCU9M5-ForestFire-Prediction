@@ -40,12 +40,6 @@ The final model was evaluated on a **held-out test set (15%)**:
 2.  **Primary Error**: There is a high **False Positive Rate**, with 32.4% of actual negative class (F) instances incorrectly predicted as positive (T). In practical applications, this could lead to "false alarms."
 3.  **Model Limitation**: Due to class imbalance in the training data (F class samples significantly outnumber T class), there is an inherent bias in the model's predictions.
 
-## How to Reproduce Results
-1.  **Environment Setup**: Install the [Orange3](https://orangedatamining.com/) data mining tool.
-2.  **Open Workflow**: Open the `orange_workflow/forestfire_analysis.ows` file from this project in Orange.
-3.  **Load Data**: Ensure the "File" widget in the workflow points to the correct path of `data/forestfires_classification.csv`.
-4.  **Execute**: After connecting all widgets, click the "Run" button in the top-left corner of the workflow canvas to execute the entire analysis pipeline and view all intermediate and final results.
-
 ## References
 1.  [How to interpret a confusion matrix for a machine learning model](https://www.evidentiyai.com/classification-metrics/confusion-matrix)
 2.  Cortez, P., & Morais, A. (2007). A Data Mining Approach to Predict Forest Fires using Meteorological Data. In *New Trends in Artificial Intelligence*.
